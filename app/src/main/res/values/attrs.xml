@@ -1,0 +1,6 @@
+<resources>
+    <declare-styleable name="ChatView">
+        <attr name="userMessageColor" format="color" />
+        <attr name="botMessageColor" format="color" />
+    </declare-styleable>
+</resources>
